@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.hse.labs"},{"l":"ru.hse.labs.second"}];updateSearchResults();
